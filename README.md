@@ -1,3 +1,10 @@
+<!-- PAI-SG-LINKS:BEGIN -->
+## Project Links
+
+- [Project Portal](https://statera-library.github.io/#repo-05_vol_02_humanoid_mechanics_and_actuators)
+- [Statera Library Portal](https://statera-library.github.io/)
+<!-- PAI-SG-LINKS:END -->
+
 # Statera Working Group — Physical AI Knowledge Initiative
 
 > **Repository Status: Manuscript Upload in Progress**  
